@@ -2,7 +2,7 @@
 
 Source de vérité partagée entre l'API, le worker, la plateforme et la CI. Toute modification passe par une PR relue par les rôles concernés.
 
-**Validé par :** API ☐ · Worker ☐ · Plateforme ☑ · CI & Ops ☐
+**Validé par :** API ☐ · Worker ☐ · Plateforme ☑ · CI & Ops ☑
 
 ## 1. Ressources AWS (Floci)
 
