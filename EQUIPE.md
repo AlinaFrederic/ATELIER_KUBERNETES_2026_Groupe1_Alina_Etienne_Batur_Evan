@@ -16,7 +16,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_WORKER | Worker | <nom prénom> |
+| @AlinaFrederic | Worker | Alina Frederic |
 
 ### Rôle 3 — Plateforme
 

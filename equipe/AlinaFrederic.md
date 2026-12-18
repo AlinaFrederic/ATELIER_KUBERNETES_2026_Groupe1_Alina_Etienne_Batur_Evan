@@ -1,3 +1,4 @@
+
 # Fiche individuelle — @<login>
 
 > Copiez ce fichier en `equipe/<votre-login>.md` (séquence 0) et complétez-le au fil de l'atelier.
@@ -6,6 +7,7 @@
 ## Rôle(s)
 
 <!-- API / Worker / Plateforme / CI & Ops -->
+Worker 
 
 ## Ce que j'ai livré
 
