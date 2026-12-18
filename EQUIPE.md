@@ -1,8 +1,8 @@
 # 👥 Équipe
 
-**Nom de l'équipe** : <nom de l'équipe>
+**Nom de l'équipe** : Groupe 1
 
-**Dépôt** : https://github.com/<owner>/<repo>
+**Dépôt** : "https://github.com/AlinaFrederic/ATELIER_KUBERNETES_2026_Groupe1_Alina_Etienne_Batur_Evan"
 
 <!-- Un tableau par rôle, séparés par un titre : chacun ne modifie que le sien, sans conflit avec les autres. -->
 
@@ -22,7 +22,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
+| @EvanLadeira | Plateforme | Evan Ladeira |
 
 ### Rôle 4 — CI & Ops
 
