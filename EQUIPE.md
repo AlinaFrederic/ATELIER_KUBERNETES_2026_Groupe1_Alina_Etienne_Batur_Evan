@@ -10,7 +10,7 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| EGraomire2 | API | GROMAIRE Etienne |
+|@EGraomire2 | API | GROMAIRE Etienne |
 
 ### Rôle 2 — Worker
 
